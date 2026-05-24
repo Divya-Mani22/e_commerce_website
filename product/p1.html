@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smartphone - Product About Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f5f6fa;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 50px 20px;
+      display: flex;
+      gap: 50px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .left {
+      flex: 1;
+    }
+    .left img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+    .left img:hover {
+      transform: scale(1.05);
+    }
+
+    .right {
+      flex: 2;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .right h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      color: #e67e22;
+      margin: 15px 0;
+    }
+
+    .description {
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      margin-bottom: 25px;
+    }
+    .features h3 {
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+    .features ul {
+      list-style: none;
+      padding: 0;
+    }
+    .features ul li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+    }
+    .features ul li::before {
+      content: "📱";
+      margin-right: 10px;
+      color: #e67e22;
+    }
+
+    button {
+      padding: 14px 22px;
+      border: none;
+      background: #e67e22;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+      width: 200px;
+      text-align: center;
+    }
+    button:hover {
+      background: #ca5d13;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <div class="left">
+      <img src="../image/smart.jpg" alt="Smartphone">
+    </div>
+
+    
+    <div class="right">
+      <h1>SuperPhone X Pro</h1>
+      <p class="price">₹15,999</p>
+
+      <p class="description">
+        The SuperPhone X Pro combines cutting-edge technology with sleek design. 
+        Enjoy ultra-fast performance, stunning display quality, and professional-grade cameras – 
+        all packed in a slim, stylish body. Perfect for gaming, photography, and productivity.
+      </p>
+
+      <div class="features">
+        <h3>Key Features</h3>
+        <ul>
+          <li>6.7" AMOLED Display, 120Hz Refresh Rate</li>
+          <li>Triple AI Camera (108MP + 12MP + 8MP)</li>
+          <li>5000mAh Battery with 65W Fast Charging</li>
+          <li>5G Connectivity & Dual SIM</li>
+          <li>128GB Storage, 8GB RAM</li>
+        </ul>
+      </div>
+
+      <button>Add to Cart 🛒</button>
+    </div>
+  </div>
+
+</body>
+</html>

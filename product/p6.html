@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wrist Watch - Product About Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f8f9fa;
+      color: #2c3e50;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 50px auto;
+      padding: 30px;
+      display: flex;
+      gap: 40px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+    }
+
+    .left {
+      flex: 1;
+    }
+    .left img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+    .left img:hover {
+      transform: scale(1.05);
+    }
+
+    .right {
+      flex: 2;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .right h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      color: #d35400;
+      margin: 15px 0;
+    }
+
+    .description {
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      margin-bottom: 25px;
+    }
+    .features h3 {
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+    .features ul {
+      list-style: none;
+      padding: 0;
+    }
+    .features ul li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+    }
+    .features ul li::before {
+      content: "⌚";
+      margin-right: 10px;
+      color: #d35400;
+    }
+
+    button {
+      padding: 14px 22px;
+      border: none;
+      background: #d35400;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+      width: 220px;
+      text-align: center;
+    }
+    button:hover {
+      background: #a04000;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Product Image -->
+    <div class="left">
+      <img src="../image/wrist.webp" alt="Wrist Watch">
+    </div>
+
+    <div class="right">
+      <h1>Classic Wrist Watch</h1>
+      <p class="price">₹3,999</p>
+
+      <p class="description">
+        Add a touch of elegance to your style with our <b>Classic Wrist Watch</b>. 
+        Designed with premium stainless steel and a sleek dial, 
+        this watch is perfect for both casual wear and formal occasions.
+      </p>
+
+      <div class="features">
+        <h3>Key Features</h3>
+        <ul>
+          <li>Premium Stainless Steel Strap</li>
+          <li>Water Resistant up to 50m</li>
+          <li>Scratch-Resistant Glass</li>
+          <li>Quartz Movement</li>
+          <li>Elegant & Modern Design</li>
+          <li>1 Year Warranty</li>
+        </ul>
+      </div>
+
+      <button>Add to Cart 🛒</button>
+    </div>
+  </div>
+
+</body>
+</html>

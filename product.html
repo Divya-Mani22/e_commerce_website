@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Headphone - Product About Page</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f7fb;
+      color: #333;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: auto;
+      padding: 50px 20px;
+      display: flex;
+      gap: 50px;
+      background: #fff;
+      border-radius: 15px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+    }
+
+    .left {
+      flex: 1;
+    }
+    .left img {
+      width: 100%;
+      border-radius: 12px;
+      transition: transform 0.3s;
+    }
+    .left img:hover {
+      transform: scale(1.05);
+    }
+
+    .right {
+      flex: 2;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .right h1 {
+      font-size: 32px;
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+
+    .price {
+      font-size: 24px;
+      font-weight: bold;
+      color: #27ae60;
+      margin: 15px 0;
+    }
+
+    .description {
+      line-height: 1.7;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      margin-bottom: 25px;
+    }
+    .features h3 {
+      margin-bottom: 10px;
+      color: #2c3e50;
+    }
+    .features ul {
+      list-style: none;
+      padding: 0;
+    }
+    .features ul li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      display: flex;
+      align-items: center;
+    }
+    .features ul li::before {
+      content: "🎧";
+      margin-right: 10px;
+      color: #27ae60;
+    }
+
+    button {
+      padding: 14px 22px;
+      border: none;
+      background: #27ae60;
+      color: white;
+      font-size: 16px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.3s;
+      width: 200px;
+      text-align: center;
+    }
+    button:hover {
+      background: #1e8449;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <!-- Product Image -->
+    <div class="left">
+      <img src="./image/wire.jpg" alt="Headphone">
+
+    </div>
+
+    <!-- Product Details -->
+    <div class="right">
+      <h1>Wireless Bluetooth Headphone</h1>
+      <p class="price">₹1,999</p>
+
+      <p class="description">
+        Experience immersive sound with these premium wireless Bluetooth headphones. 
+        Designed for music lovers, they deliver deep bass, crystal-clear audio, and all-day comfort. 
+        Perfect for travel, gaming, and daily use.
+      </p>
+
+      <div class="features">
+        <h3>Key Features</h3>
+        <ul>
+          <li>Wireless Bluetooth 5.0 Connectivity</li>
+          <li>Up to 30 Hours Battery Life</li>
+          <li>Noise Cancellation Technology</li>
+          <li>Built-in Mic for Hands-Free Calls</li>
+          <li>Lightweight & Comfortable Design</li>
+        </ul>
+      </div>
+
+      <button>Add to Cart 🛒</button>
+    </div>
+  </div>
+
+</body>
+</html>

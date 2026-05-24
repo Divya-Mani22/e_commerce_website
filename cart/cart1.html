@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Single Item Cart</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url("./image/cart.jpg") no-repeat center center/cover;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .cart-box {
+      background: white;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      width: 300px;
+      text-align: center;
+    }
+    table {
+      width: 100%;
+      margin-top: 15px;
+      border-collapse: collapse;
+    }
+    table td {
+      padding: 8px;
+    }
+    input[type="number"] {
+      width: 50px;
+      padding: 5px;
+    }
+    .total-box {
+      margin-top: 15px;
+      font-weight: bold;
+      font-size: 18px;
+      color: #333;
+    }
+  </style>
+</head>
+<body>
+  
+  <div class="cart-box">
+    <h2>My Cart</h2>
+    <table>
+      <tr>
+        <td>Item:</td>
+        <td>Headphone</td>
+      </tr>
+      <tr>
+        <td>Price:</td>
+        <td id="price">1,999</td>
+      </tr>
+      <tr>
+        <td>Quantity:</td>
+        <td><input type="number" id="qty" value="1" min="2" onchange="updateCart()"></td>
+      </tr>
+      <tr>
+        <td>Total:</td>
+        <td id="total">1,999</td>
+      </tr>
+    </table>
+    <div class="total-box">
+      Grand Total: ₹<span id="grandTotal">1,999</span>
+    </div>
+  </div>
+
+  <script>
+    function updateCart() {
+      let price = parseInt(document.getElementById("price").innerText);
+      let qty = document.getElementById("qty").value;
+      let total = price * qty;
+
+      document.getElementById("total").innerText = total;
+      document.getElementById("grandTotal").innerText = total;
+    }
+  </script>
+
+</body>
+</html>

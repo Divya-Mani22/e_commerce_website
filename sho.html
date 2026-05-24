@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop - MyShop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+    }
+
+    
+    nav {
+      background: #333;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 30px;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+    }
+    nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    
+    .shop {
+      padding: 40px;
+      text-align: center;
+    }
+    .shop h1 {
+      font-size: 35px;
+      margin-bottom: 20px;
+      color: #333;
+    }
+
+    
+    .filters {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      margin-bottom: 30px;
+    }
+    .filters input, .filters select {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 16px;
+    }
+
+    
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .product-card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 15px;
+      transition: 0.3s;
+    }
+    .product-card:hover {
+      transform: translateY(-5px);
+    }
+    .product-card img {
+      width: 100%;
+      height: 280px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .product-card h3 {
+      margin: 15px 0 10px;
+      color: #333;
+    }
+    .product-card p {
+      color: #666;
+      margin-bottom: 10px;
+    }
+    .product-card button {
+      background: #333;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .product-card button:hover {
+      background: #ffd700;
+      color: #333;
+    }
+
+    
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  
+  <nav>
+    <div class="logo">MyShop</div>
+    <ul>
+      <li><a href="hom.html">Home</a></li>
+      <li><a href="sho.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="cont.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+
+  <section class="shop">
+    <h1>Our Products</h1>
+
+    <div class="filters">
+      
+      <input type="text" id="searchInput" placeholder="Search for products..." onkeyup="filterProducts()">
+
+      
+      <select id="categoryFilter" onchange="filterProducts()">
+        <option value="all">All Categories</option>
+        <option value="electronics">Electronics</option>
+        <option value="fashion">Fashion</option>
+        <option value="accessories">Accessories</option>
+      </select>
+    </div>
+
+    
+    <div class="products" id="productList">
+      
+      
+      <div class="product-card" data-category="electronics">
+        <a href="./product.html"><img src="./image/blu.jpg" alt="Headphones"></a>
+        <h3>Wireless Headphones</h3>
+        <p>₹1999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="electronics">
+        <a href="./product/p1.html"><img src="./image/smart.jpg" alt="Smartphone"></a>
+        <h3>Smartphone</h3>
+        <p>₹15,999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="electronics">
+        <a href="./product/p2.html"><img src="./image/laptop.jpg" alt="Laptop"></a>
+        <h3>Laptop</h3>
+        <p>₹49,999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      
+      <div class="product-card" data-category="fashion">
+        <a href="./product/p3.html"><img src="./image/sport.webp" alt="Shoes"></a>
+        <h3>Sports Shoes</h3>
+        <p>₹2499</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="fashion">
+        <a href="./product/p4.html"><img src="./image/jacket.webp" alt="Jacket"></a>
+        <h3>Leather Jacket</h3>
+        <p>₹5999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="fashion">
+        <a href="./product/p5.html"><img src="./image/t shirt.webp" alt="T-Shirt"></a>
+        <h3>Cotton T-Shirt</h3>
+        <p>₹999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      
+      <div class="product-card" data-category="accessories">
+        <a href="./product/p6.html"><img src="./image/wrist.webp" alt="Watch"></a>
+        <h3>Wrist Watch</h3>
+        <p>₹3999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="accessories">
+        <a href="./product/p7.html"><img src="./image/Sunglasses.webp" alt="Sunglasses"></a>
+        <h3>Sunglasses</h3>
+        <p>₹1499</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="accessories">
+        <a href="./product/p8.html"><img src="./image/handbag.webp" alt="Handbag"></a>
+        <h3>Leather Handbag</h3>
+        <p>₹2999</p>
+        <button>Add to Cart</button>
+      </div>
+
+      <div class="product-card" data-category="accessories">
+        <a href="./product/p9.html"><img src="./image/wallet.webp" alt="Wallet"></a>
+        <h3>Wallet</h3>
+        <p>₹799</p>
+        <button>Add to Cart</button>
+      </div>
+
+    </div>
+  
+  <footer>
+    <p>&copy; 2025 MyShop. All Rights Reserved.</p>
+  </footer>
+  <script>
+    function filterProducts() {
+      let input = document.getElementById("searchInput").value.toLowerCase();
+      let category = document.getElementById("categoryFilter").value;
+      let products = document.getElementsByClassName("product-card");
+
+      for (let i = 0; i < products.length; i++) {
+        let productName = products[i].getElementsByTagName("h3")[0].innerText.toLowerCase();
+        let productCategory = products[i].getAttribute("data-category");
+
+        if (
+          (productName.includes(input)) &&
+          (category === "all" || category === productCategory)
+        ) {
+          products[i].style.display = "block";
+        } else {
+          products[i].style.display = "none";
+        }
+      }
+    }
+  </script>
+
+<div style="text-align:center; margin-top: 30px;">
+  <form action="PaymentServlet" method="post">
+    <input type="hidden" name="amount" value="1999">
+    <button type="submit" style="padding:10px 20px; background:#333; color:white; border:none; border-radius:5px;">
+      Proceed to Payment
+    </button>
+  </form>
+</div>
+
+
+</body>
+</html>

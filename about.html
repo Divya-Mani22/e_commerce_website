@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us - MyShop</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    
+    nav {
+      background: #333;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      padding: 15px 30px;
+    }
+    nav .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin: 0 15px;
+    }
+    nav ul li a {
+      text-decoration: none;
+      color: white;
+    }
+    nav ul li a:hover {
+      color: #ffd700;
+    }
+
+    
+    .about {
+      padding: 50px;
+      background: #c0b5b5;
+      text-align: center;
+    }
+    .about h1 {
+      margin-bottom: 20px;
+      font-size: 40px;
+      color: #060505;
+    }
+    .about p {
+      max-width: 800px;
+      margin: auto;
+      font-size: 18px;
+      color: #4a4646;
+    }
+
+    
+    .mission {
+      padding: 50px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 40px;
+    }
+    .mission img {
+      width: 350px;
+      border-radius: 10px;
+    }
+    .mission-text {
+      max-width: 500px;
+    }
+    .mission-text h2 {
+      color: #333;
+      margin-bottom: 15px;
+    }
+    .mission-text p {
+      color: #555;
+      font-size: 17px;
+    }
+
+    
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+    }
+
+    @media (max-width: 768px) {
+      .mission {
+        flex-direction: column;
+        text-align: center;
+      }
+      .mission img {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+  <nav>
+    <div class="logo">MyShop</div>
+    <ul>
+      <li><a href="./hom.html">Home</a></li>
+      <li><a href="sho.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="./cont.html">Contact</a></li>
+      <li><a href="login.html">Login</a></li>
+    </ul>
+  </nav>
+
+  <section class="about">
+    <h1>About Us</h1>
+    <p>
+      Welcome to <b>MyShop</b>, your trusted online shopping destination.  
+      We aim to provide a wide variety of quality products at affordable prices.  
+      Our goal is to make online shopping simple, convenient, and enjoyable for everyone.
+    </p>
+  </section>
+
+  
+  <section class="mission">
+    <img src="./image/mission.avif" alt="Our Team">
+    <div class="mission-text">
+      <h2>Our Mission</h2>
+      <p>
+        At <b>MyShop</b>, we believe in customer satisfaction.  
+        Our mission is to deliver the best products to your doorstep with reliable service and secure transactions.  
+        We continuously improve our platform to provide a smooth shopping experience for our customers.
+      </p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 MyShop. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>

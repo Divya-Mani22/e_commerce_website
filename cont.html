@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    header {
+      background: #27ae60;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    h2 {
+      margin-bottom: 15px;
+      color: #27ae60;
+    }
+
+    
+    .contact-form {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+      margin-bottom: 40px;
+    }
+
+    .contact-form label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+
+    .contact-form input, 
+    .contact-form textarea {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 15px;
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .contact-form button {
+      background: #27ae60;
+      color: white;
+      padding: 12px 20px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .contact-form button:hover {
+      background: #219150;
+    }
+
+    
+    .team {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 3px 15px rgba(0, 0, 0, 0.1);
+    }
+
+    .card img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin-bottom: 8px;
+      color: #222;
+    }
+
+    .card p {
+      margin: 5px 0;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Contact Us</h1>
+    <p>We’re here to help you with any queries</p>
+  </header>
+
+  <div class="container">
+
+    <section class="contact-form">
+      <h2>Send Us Your Query</h2>
+      <form>
+        <label for="name">Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+
+        <label for="message">Message</label>
+        <textarea id="message" rows="5" placeholder="Write your query..." required></textarea>
+
+        <button type="submit">Submit Query</button>
+      </form>
+    </section>
+
+    
+    <section>
+      <h2>Meet Our Founder</h2>
+      <div class="team">
+        <div class="card">
+          <img src="./image/pr2.jpg" alt="Founder">
+          <h3>Arun Kumar</h3>
+          <p>Founder & CEO</p>
+          <p>Email: arun@myshop.com</p>
+          <p>Vision: To bring quality products at best prices.</p>
+        </div>
+      </div>
+    </section>
+
+    
+    <section>
+      <h2>Our Delivery Team</h2>
+      <div class="team">
+        <div class="card">
+          <img src="./image/pr1.webp" alt="Delivery Man">
+          <h3>Ravi Kumar</h3>
+          <p>Senior Delivery Executive</p>
+          <p>Contact: +91 9876543210</p>
+        </div>
+        <div class="card">
+          <img src="./image/pr.avif" alt="Delivery Woman">
+          <h3>Priya Sharma</h3>
+          <p>Delivery Executive</p>
+          <p>Contact: +91 9123456789</p>
+        </div>
+      </div>
+    </section>
+  </div>
+
+</body>
+</html>

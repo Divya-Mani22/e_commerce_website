@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MyShop - Home</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+    }
+
+    /* Header */
+    header {
+      background: #333;
+      color: #fff;
+      padding: 15px 30px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    header h1 {
+      font-size: 24px;
+      color: #ffd700;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-size: 16px;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+
+    /* Hero Section */
+    .hero {
+      background: url("https://images.unsplash.com/photo-1523275335684-37898b6baf30") no-repeat center/cover;
+      height: 70vh;
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+    }
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+    .hero p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .hero button {
+      padding: 12px 25px;
+      font-size: 18px;
+      border: none;
+      background: #ffd700;
+      color: #333;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero button:hover {
+      background: #ffb300;
+    }
+
+    /* Free Trial Section */
+    .trial {
+      background: #f8f8f8;
+      padding: 50px 20px;
+      text-align: center;
+    }
+    .trial h2 {
+      font-size: 32px;
+      margin-bottom: 10px;
+    }
+    .trial p {
+      font-size: 18px;
+      margin-bottom: 20px;
+    }
+    .trial input[type="email"] {
+      padding: 10px;
+      width: 250px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      margin-right: 10px;
+    }
+    .trial button {
+      padding: 10px 20px;
+      background: #333;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+    .trial button:hover {
+      background: #ffd700;
+      color: #333;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: #ddd;
+      text-align: center;
+      padding: 20px;
+    }
+    .feedback {
+  padding: 50px;
+  background: #f9f9f9;
+  text-align: center;
+}
+.feedback h2 {
+  font-size: 30px;
+  margin-bottom: 30px;
+  color: #333;
+}
+.feedback-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.feedback-card {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 300px;
+  transition: 0.3s;
+}
+.feedback-card:hover {
+  transform: translateY(-5px);
+}
+.feedback-card p {
+  font-size: 16px;
+  color: #555;
+  margin-bottom: 15px;
+}
+.feedback-card h4 {
+  color: #333;
+  font-size: 14px;
+}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MyShop</h1>
+    <nav>
+      <a href="hom.html">Home</a>
+      <a href="sho.html">Shop</a>
+      <a href="cont.html">Contact</a>
+      
+      <a href="about.html">About</a>
+      <a href="login.html">login</a>
+      
+    </nav>
+  </header>
+
+
+  <section class="hero">
+    <h2>Welcome to MyShop</h2>
+    <p>Find the best products at unbeatable prices. Shop smarter with us.</p>
+    <button onclick="document.querySelector('.trial').scrollIntoView({behavior:'smooth'})">Start Free Trial</button>
+  </section>
+
+
+  <section class="trial">
+    <h2>Start Your Free Trial Today</h2>
+    <p>Sign up with your email and enjoy 7 days of free shopping benefits!</p>
+    <form onsubmit="startTrial(event)">
+      <input type="email" placeholder="Enter your email" required>
+      <button type="submit">Start Free Trial</button>
+    </form>
+  </section>
+  <section class="feedback">
+  <h2>What Our Customers Say</h2>
+  <div class="feedback-container">
+    
+    <div class="feedback-card">
+      <p>"MyShop has transformed the way I shop online. The products are of top quality, delivery is fast, and customer support is excellent!"</p>
+      <h4>- Priya S., Bangalore</h4>
+    </div>
+
+    <div class="feedback-card">
+      <p>"I love how easy it is to find what I need on MyShop. The discounts are amazing, and I’ll definitely recommend it to my friends!"</p>
+      <h4>- Arjun R., Chennai</h4>
+    </div>
+
+    <div class="feedback-card">
+      <p>"Great shopping experience. Smooth checkout, safe payment, and fast delivery."</p>
+      <h4>- Meena K., Hyderabad</h4>
+    </div>
+
+  </div>
+</section>
+
+  <
+  <footer>
+    <p>&copy; 2025 MyShop. Built with ❤️ for our customers.</p>
+  </footer>
+
+  <script>
+    function startTrial(event) {
+      event.preventDefault();
+      alert("🎉 Free trial activated! Check your email for confirmation.");
+    }
+  </script>
+</body>
+</html>
